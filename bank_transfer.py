@@ -98,5 +98,6 @@ transfer_money(1, 2, 300, simulate_error=False)
 logging.info("Balances after successful transfer:")
 show_balances()
 
+
 # Close DB
 conn.close()
