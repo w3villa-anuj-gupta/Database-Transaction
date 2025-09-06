@@ -1,0 +1,23 @@
+2025-09-06 17:33:03,577 - INFO - Initial Balances:
+2025-09-06 17:33:03,577 - INFO - Account Alice (ID 1): Balance = 1000
+2025-09-06 17:33:03,577 - INFO - Account Bob (ID 2): Balance = 500
+2025-09-06 17:33:03,577 - INFO - Starting transfer ammount 200 from Account id 1 to 2 
+2025-09-06 17:33:03,577 - INFO - Deducted 200 from Account 1
+2025-09-06 17:33:03,577 - ERROR - Error occurred: Simulated error during transaction!. Rolling back transaction...
+2025-09-06 17:33:03,577 - INFO - Rollback complete. No partial changes applied.
+2025-09-06 17:33:03,577 - INFO - Balances after rollback (simulated error):
+2025-09-06 17:33:03,578 - INFO - Account Alice (ID 1): Balance = 1000
+2025-09-06 17:33:03,578 - INFO - Account Bob (ID 2): Balance = 500
+2025-09-06 17:33:03,578 - INFO - Starting transfer ammount 2000 from Account id 2 to 1 
+2025-09-06 17:33:03,578 - ERROR - Error occurred: Insufficient balance in Account 2! Current balance = 500. Rolling back transaction...
+2025-09-06 17:33:03,578 - INFO - Rollback complete. No partial changes applied.
+2025-09-06 17:33:03,578 - INFO - Balances after insufficient balance attempt:
+2025-09-06 17:33:03,578 - INFO - Account Alice (ID 1): Balance = 1000
+2025-09-06 17:33:03,578 - INFO - Account Bob (ID 2): Balance = 500
+2025-09-06 17:33:03,578 - INFO - Starting transfer ammount 300 from Account id 1 to 2 
+2025-09-06 17:33:03,578 - INFO - Deducted 300 from Account 1
+2025-09-06 17:33:03,578 - INFO - Added 300 to Account 2
+2025-09-06 17:33:03,583 - INFO - Transaction committed successfully
+2025-09-06 17:33:03,583 - INFO - Balances after successful transfer:
+2025-09-06 17:33:03,583 - INFO - Account Alice (ID 1): Balance = 700
+2025-09-06 17:33:03,583 - INFO - Account Bob (ID 2): Balance = 800
